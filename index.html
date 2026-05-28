@@ -1,0 +1,277 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Akash Kumar • Data Analyst</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a0f1a" />
+  <meta name="description" content="3D Portfolio of Akash Kumar — Data Analyst" />
+  
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <nav class="topbar" aria-label="Quick navigation">
+    <a href="#technologies">Technologies</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#certifications">Certifications</a>
+  </nav>
+
+  <main class="overlay">
+    <header class="hero" id="home" aria-label="Hero">
+      <div class="hero-left">
+        <div class="kicker"><span class="dot"></span> Data • Analytics • Insight</div>
+        <h1>Akash Kumar</h1>
+        <div class="subtitle">Data Analyst • Aspiring Research Associate</div>
+        <div class="badge-row" aria-label="Highlights">
+          <div class="badge">Analytical Problem Solving</div>
+          <div class="badge">ETL & Dashboards</div>
+          <div class="badge">SQL • Python • Power BI</div>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <button class="btn" id="resumeBtn">Resume</button>
+        </div>
+        <p class="note">Tip: Click the floating 3D tiles to navigate sections.</p>
+      </div>
+      <div class="hero-right">
+        <div class="photo" title="Profile photo">
+          <img id="profile-photo" src="dp.png" alt="Akash Kumar" />
+        </div>
+      </div>
+    </header>
+
+    <section id="technologies" aria-label="Technologies">
+      <h2>Technologies</h2>
+      <p class="section-sub">Click a technology to see relevant experience, projects, and certifications.</p>
+
+      <div class="tech-grid" id="techGrid">
+        <div class="tech" data-tech="Python" title="Python">
+          <img alt="Python" src="https://cdn.simpleicons.org/python/3776AB" />
+          <span>Python</span>
+        </div>
+        <div class="tech" data-tech="PySpark" title="PySpark">
+          <img alt="Apache Spark" src="https://cdn.simpleicons.org/apachespark/E25A1C" />
+          <span>PySpark</span>
+        </div>
+        <div class="tech" data-tech="SQL" title="SQL">
+          <img alt="SQL" src="https://cdn.simpleicons.org/mysql/4479A1" />
+          <span>SQL</span>
+        </div>
+        <div class="tech" data-tech="VBA" title="VBA">
+          <img alt="VBA (Excel)" src="icons8-microsoft-excel-2019-48.png" />
+          <span>VBA</span>
+        </div>
+        <div class="tech" data-tech="MySQL" title="MySQL">
+          <img alt="MySQL" src="https://cdn.simpleicons.org/mysql/4479A1" />
+          <span>MySQL</span>
+        </div>
+        <div class="tech" data-tech="PostgreSQL" title="PostgreSQL">
+          <img alt="PostgreSQL" src="https://cdn.simpleicons.org/postgresql/4169E1" />
+          <span>PostgreSQL</span>
+        </div>
+        <div class="tech" data-tech="HTML/CSS" title="HTML/CSS">
+          <img alt="HTML5" src="https://cdn.simpleicons.org/html5/E34F26" />
+          <span>HTML/CSS</span>
+        </div>
+
+        <div class="tech" data-tech="Excel" title="Advance Excel">
+          <img alt="Excel" src="icons8-microsoft-excel-2019-48.png" />
+          <span>Advance Excel</span>
+        </div>
+        <div class="tech" data-tech="Power BI" title="Power BI">
+          <img alt="Power BI" src="icons8-power-bi-2021-48.png" />
+          <span>Power BI</span>
+        </div>
+        <div class="tech" data-tech="Generative AI" title="Generative AI">
+          <img alt="AI" src="https://cdn.simpleicons.org/openai/74AA9C" />
+          <span>Generative AI</span>
+        </div>
+        <div class="tech" data-tech="Linux" title="Linux">
+          <img alt="Linux" src="https://cdn.simpleicons.org/linux/FCC624" />
+          <span>Linux</span>
+        </div>
+        <div class="tech" data-tech="Jupyter" title="Jupyter">
+          <img alt="Jupyter" src="https://cdn.simpleicons.org/jupyter/F37626" />
+          <span>Jupyter</span>
+        </div>
+        <div class="tech" data-tech="Databricks" title="Databricks">
+          <img alt="Databricks" src="https://cdn.simpleicons.org/databricks/FF3621" />
+          <span>Databricks</span>
+        </div>
+        <div class="tech" data-tech="Microsoft Azure" title="Microsoft Azure">
+          <img alt="Azure" src="icons8-azure-48.png" />
+          <span>Microsoft Azure</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-label="Projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Amazon Prime Data Pipeline</h3>
+          <p>Designed and implemented a complete ETL pipeline ingesting data from a public HTTP API into Azure Data Lake Storage (ADLS) using cloud storage redundancy models, and management hierarchies. Applied Medallion Architecture for structured data organization and layered transformation in ADLS Gen2. Connected Azure Databricks notebooks to Power BI, enabling dynamic dashboards and data visualization through Direct Lake connectivity, ensured secure and efficient data flow across linked services in ADF.</p>
+          <div class="chips" aria-label="Tech stack">
+            <span class="chip">Azure Data Factory</span>
+            <span class="chip">Azure Databricks</span>
+            <span class="chip">PySpark</span>
+            <span class="chip">ADLS</span>
+            <span class="chip">Power BI</span>
+          </div>
+          <a href="#" target="_blank" rel="noopener">Open Project</a>
+        </article>
+
+        <article class="project">
+          <h3>Business Insight Hub – Sales & Procurement Dashboards</h3>
+          <p>Designed a star schema data model connecting sales, procurement, vendor, and product datasets to support scalable relations followed by defining DAX measures for dynamic KPIs, time intelligence for threshold alerts. Implemented drill through filters, bookmarks, and custom tooltips to improve user navigation and interactivity. Optimized dashboard performance using visual load analysis and removed redundant queries to reduce refresh time.</p>
+          <div class="chips" aria-label="Tech stack">
+            <span class="chip">Power BI</span>
+            <span class="chip">DAX</span>
+            <span class="chip">Power Query</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Excel</span>
+          </div>
+          <a href="#" target="_blank" rel="noopener">Open Project</a>
+        </article>
+
+        <article class="project">
+          <h3>Churn Data Analysis</h3>
+          <p>Leveraged analytical problem-solving skills to examine HR data, focusing on gender-related KPIs, and identified root causes for gender balance issues at the executive management level.</p>
+          <div class="chips" aria-label="Tech stack">
+            <span class="chip">Microsoft Power BI</span>
+            <span class="chip">Excel</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Power Query</span>
+          </div>
+          <a href="#" target="_blank" rel="noopener">Open Project</a>
+        </article>
+
+        <article class="project">
+          <h3>ETL Pipeline</h3>
+          <p>Designed an ETL process from REST API and processed raw data using Pandas for data preprocessing. Set up and optimized a PostgreSQL database, efficiently storing records for analysis and reporting.</p>
+          <div class="chips" aria-label="Tech stack">
+            <span class="chip">Python</span>
+            <span class="chip">REST API</span>
+            <span class="chip">PostgreSQL</span>
+          </div>
+          <a href="#" target="_blank" rel="noopener">Open Project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" aria-label="Professional Journey">
+      <h2>Journey</h2>
+      <p class="section-sub">A visual timeline of my professional experience and education.</p>
+      <div class="timeline">
+        <div class="entry">
+          <div class="where">Parth Pharmacy and Distribution</div>
+          <div class="role">Data Analyst</div>
+          <div class="desc">Developed and automated weekly/monthly sales and purchase reports using Excel and SQL.</div>
+        </div>
+        <div class="entry">
+          <div class="where">Edulyt India</div>
+          <div class="role">Data Analyst Internship</div>
+          <div class="desc">Developed and executed hypothesis testing and statistical models using Python and SQL.</div>
+        </div>
+        <div class="entry">
+          <div class="where">Sandor Mediciades</div>
+          <div class="role">Data Analyst</div>
+          <div class="desc">Built dashboards with data connected across multiple sources.</div>
+        </div>
+        <div class="entry">
+          <div class="where">Pondicherry University</div>
+          <div class="role">MCA • Web Technologies and Data Science</div>
+        </div>
+        <div class="entry">
+          <div class="where">Delhi University</div>
+          <div class="role">BA Programme • Economics</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" aria-label="Certifications">
+      <h2>Certifications</h2>
+      <div class="certs">
+        <div class="cert">
+          <img alt="Coursera" src="https://cdn.simpleicons.org/coursera/0056D2" />
+          <div>
+            <div class="name">Excel Skills for Business</div>
+            <div class="org">Coursera</div>
+          </div>
+        </div>
+        <div class="cert">
+          <img alt="Microsoft" src="icons8-power-bi-2021-48.png" />
+          <div>
+            <div class="name">Power BI for Data Analysis</div>
+            <div class="org">Microsoft Learn</div>
+          </div>
+        </div>
+        <div class="cert">
+          <img alt="HackerRank" src="https://cdn.simpleicons.org/hackerrank/00EA64" />
+          <div>
+            <div class="name">SQL – HackerRank</div>
+            <div class="org">
+              Achieved 5-Star in SQL challenge by solving 100+ questions. Completed a 50-day SQL Challenge.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="socials" aria-label="Social Links">
+    <a href="https://github.com/Karry-Packer/" target="_blank" rel="noopener" title="GitHub">
+      <img alt="GitHub" src="https://cdn.simpleicons.org/github/ffffff" />
+    </a>
+    <a href="https://www.linkedin.com/in/akash-kumar-338301147/" target="_blank" rel="noopener" title="LinkedIn">
+      <img alt="LinkedIn" src="linkedin-big-logo.png" title="linkedin icons">
+    </a>
+    <a href="https://www.hackerrank.com/profile/h22352003" target="_blank" rel="noopener" title="HackerRank">
+      <img alt="HackerRank" src="https://cdn.simpleicons.org/hackerrank/00EA64" />
+    </a>
+  </aside>
+
+  <!-- Resume Download Modal -->
+  <div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="dialog">
+      <h3 id="resumeModalTitle">Download Resume</h3>
+      <div class="muted">Choose your preferred format</div>
+      <div class="resume-options">
+        <button class="resume-option" data-format="pdf">
+          <div class="format-icon">📄</div>
+          <div class="format-info">
+            <div class="format-name">PDF Format</div>
+            <div class="format-desc">Best for printing and sharing</div>
+          </div>
+        </button>
+        <button class="resume-option" data-format="doc">
+          <div class="format-icon">📝</div>
+          <div class="format-info">
+            <div class="format-name">DOC Format</div>
+            <div class="format-desc">Editable Microsoft Word document</div>
+          </div>
+        </button>
+      </div>
+      <button class="close" id="resumeModalClose" type="button">×</button>
+    </div>
+  </div>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="dialog">
+      <h3 id="modalTitle">Technology</h3>
+      <div class="muted" id="modalSubtitle">Relevant experience, projects, and certifications</div>
+      <div id="modalContent"></div>
+      <button class="close" id="modalClose" type="button">Close</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
+  <script src="https://unpkg.com/three@0.160.0/examples/js/controls/OrbitControls.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
